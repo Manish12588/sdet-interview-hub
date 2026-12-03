@@ -4,7 +4,7 @@
 
 Static site: plain HTML, CSS and JavaScript. No build step, no dependencies.
 
-Live site: https://sdet.mkumardevops.in
+Live site: https://interview-prep.mkumardevops.in
 
 ## Project layout
     index.html            page shell
@@ -24,10 +24,10 @@ Live site: https://sdet.mkumardevops.in
 ## Deploy to GitHub Pages with a custom domain
 1. Push this folder to a GitHub repo, branch `main`.
 2. Repo > Settings > Pages > Build and deployment > Source: **GitHub Actions**.
-3. In the same Pages screen set **Custom domain** to `sdet.mkumardevops.in` and save.
+3. In the same Pages screen set **Custom domain** to `interview-prep.mkumardevops.in` and save.
 4. At your DNS provider for `mkumardevops.in` add:
 
-       Type: CNAME   Name: sdet   Value: manish12588.github.io
+       Type: CNAME   Name: interview-prep   Value: manish12588.github.io
 
    (Use your own GitHub username in lowercase. If the DNS is on Cloudflare, set the record to "DNS only" until HTTPS is issued.)
 5. Wait for DNS (minutes to a few hours), then tick **Enforce HTTPS** in Settings > Pages.

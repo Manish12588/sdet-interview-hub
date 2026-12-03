@@ -10,7 +10,7 @@ Static study site: 300 SDET interview questions (Playwright, CI/CD, AI in QA) pl
 
     python3 -m http.server 8000     # serve locally, open http://localhost:8000
 
-Deployment: `.github/workflows/pages.yml` uploads the whole repo root to GitHub Pages on every push to `main`. `CNAME` holds the custom domain (`sdet.mkumardevops.in`); `.nojekyll` disables Jekyll processing.
+Deployment: `.github/workflows/pages.yml` uploads the whole repo root to GitHub Pages on every push to `main`. `CNAME` holds the custom domain (`interview-prep.mkumardevops.in`); `.nojekyll` disables Jekyll processing.
 
 ## Architecture
 
